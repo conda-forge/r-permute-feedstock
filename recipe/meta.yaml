@@ -3,7 +3,7 @@
 
 package:
   name: {{ name|lower }}
-  version: {{ version|replace("-", "_") }}
+  version: "{{ version|replace('-', '_') }}"
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
 build:
   merge_build_host: true  # [win]
   noarch: generic
-  number: 0
+  number: 1
   script: R CMD INSTALL --build .
   rpaths:
     - lib/R/lib/
